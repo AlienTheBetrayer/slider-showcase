@@ -13,3 +13,9 @@ Pages:
 - Pricing page
 - Informative brand page
 - Checkout page
+
+![preview](https://github.com/AlienTheBetrayer/slider-showcase/blob/main/readme-images/sliders-1.png)
+![preview](https://github.com/AlienTheBetrayer/slider-showcase/blob/main/readme-images/sliders-2.png)
+![preview](https://github.com/AlienTheBetrayer/slider-showcase/blob/main/readme-images/sliders-3.png)
+![preview](https://github.com/AlienTheBetrayer/slider-showcase/blob/main/readme-images/sliders-4.png)
+![preview](https://github.com/AlienTheBetrayer/slider-showcase/blob/main/readme-images/sliders-5.png)
