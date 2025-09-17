@@ -1,0 +1,27 @@
+.section-slider {
+
+}
+
+.section-sliders-heading {
+    margin: var(--padding) auto;
+}
+
+
+.slider-container {
+    width: 100%;
+    height: 500px;
+}
+
+.elem {
+    display: flex;
+    justify-content: center;
+    user-select: none;
+    align-items: center;
+}
+
+.elem > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    user-select: none;
+}

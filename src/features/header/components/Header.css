@@ -1,0 +1,75 @@
+.header {
+    position: sticky;
+    width: 100%;
+    max-width: var(--page-width);
+    padding: 0 var(--padding);
+    margin: var(--padding) auto;
+    top: var(--padding);
+    z-index: 100;
+}
+
+.header-nav {
+    border-radius: 30px;
+    backdrop-filter: blur(5px) grayscale(100%);
+    background-color: var(--header);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 64px;
+    width: 100%;
+    margin: 0 auto;
+    padding: var(--padding);
+}
+
+.header-section {
+    display: flex;
+    gap: var(--gap);    
+}
+
+.header-nav button > a {
+    width: 100%;
+}
+
+.header-nav a {
+    padding: 0 32px;
+}
+
+
+@media (max-width: 640px) {
+    .header-nav {
+        gap: 4px;
+        font-size: 0;
+    }
+
+    .header-nav a {
+        padding: 0;
+    }
+    
+    .header-nav a::after {
+        font-size: var(--font-default);
+    }
+
+    .header-home::after {
+        content: '🏠';
+    }
+
+    .header-sliders::after {
+        content: '🎛️';
+    }
+
+    .header-pricing::after {
+        content: '💲';
+    }
+
+    .header-whyus::after {
+        content: '❓';
+    }
+
+    .header-purchase::after {
+        content: '🛒';
+    }
+
+    .header-section {
+        gap: 4px;
+    }
+}

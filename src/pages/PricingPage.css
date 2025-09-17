@@ -1,0 +1,43 @@
+.section-pricing-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: calc(var(--gap) * 2);
+}
+
+@media (max-width: 1000px) {
+    .section-pricing-cards {
+        gap: var(--gap);
+    }
+}
+
+@media (max-width: 768px) {
+    .section-pricing-cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+.section-pricing-card {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-height: 420px;
+    padding: var(--padding);
+    gap: var(--gap);
+    background-color: var(--shadowed);
+    border-radius: 20px;
+}
+
+.section-pricing-card-standard {
+    border: 3px solid var(--transparent-border);
+}
+
+.section-pricing-card-button {
+    margin-top: auto;
+    max-width: 200px;
+}
+
+@media (max-width: 768px) {
+    .section-pricing-card-button {
+        max-width: 100%;
+    }
+}
